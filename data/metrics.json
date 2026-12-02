@@ -1,0 +1,12 @@
+{
+  "test_notes": 40,
+  "evaluated_notes": 40,
+  "no_known_terms_notes": 0,
+  "adjusted_rand_index": 1.0,
+  "one_topic_reference_ari": 0.0,
+  "heldout_perplexity": 245.44207730517905,
+  "train_notes": 160,
+  "vocabulary_size": 235,
+  "topics": 4,
+  "lda_passes": 30
+}

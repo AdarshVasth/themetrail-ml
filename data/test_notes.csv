@@ -1,0 +1,41 @@
+note_id,text,theme,split
+gardening-40,The garden group spread compost around young roots. The roots needed space beneath the fresh potting soil. We saved seeds for another season in the garden.,gardening,test
+gardening-41,"The garden group spread compost around young roots. The roots needed space beneath the fresh potting soil. Our notes listed sunlight, watering and healthy roots.",gardening,test
+gardening-42,The gardeners moved flower pots into gentle sunlight. Mulch kept the soil moist near the growing plants. We saved seeds for another season in the garden.,gardening,test
+gardening-43,"We planted tomato seedlings in raised garden beds. A compost bucket supplied nutrients for the vegetable patch. Our notes listed sunlight, watering and healthy roots.",gardening,test
+gardening-44,"Volunteers watered vegetable plants before the warm afternoon. Garden tools helped loosen soil without damaging seedlings. Our notes listed sunlight, watering and healthy roots.",gardening,test
+gardening-45,We checked the soil beside our herb seedlings. Mulch kept the soil moist near the growing plants. Next week we will inspect the plants and refill the watering cans.,gardening,test
+gardening-46,We planted tomato seedlings in raised garden beds. A compost bucket supplied nutrients for the vegetable patch. Next week we will inspect the plants and refill the watering cans.,gardening,test
+gardening-47,Volunteers watered vegetable plants before the warm afternoon. A compost bucket supplied nutrients for the vegetable patch. We saved seeds for another season in the garden.,gardening,test
+gardening-48,We planted tomato seedlings in raised garden beds. Mulch kept the soil moist near the growing plants. The group planned a compost and soil workshop.,gardening,test
+gardening-49,"The garden group spread compost around young roots. A compost bucket supplied nutrients for the vegetable patch. Our notes listed sunlight, watering and healthy roots.",gardening,test
+cycling-40,We planned a bicycle ride along the marked trail. Fresh tire pressure improved the bicycle ride on rough ground. The bike group finished by checking brakes and chains.,cycling,test
+cycling-41,The cycling group checked bicycle tires before the ride. The riders tested helmets and signals before crossing roads. The bike group finished by checking brakes and chains.,cycling,test
+cycling-42,The cycling group checked bicycle tires before the ride. The riders tested helmets and signals before crossing roads. Everyone practiced hand signals before leaving on bicycles.,cycling,test
+cycling-43,We adjusted the bicycle brakes beside the cycle path. The riders tested helmets and signals before crossing roads. We compared bicycle gears for the long uphill ride.,cycling,test
+cycling-44,"We adjusted the bicycle brakes beside the cycle path. Fresh tire pressure improved the bicycle ride on rough ground. The cycling notes recorded distance, gears and tire pressure.",cycling,test
+cycling-45,We adjusted the bicycle brakes beside the cycle path. The route map showed steep climbs and a safe bike lane. Next time the riders will carry a pump and puncture kit.,cycling,test
+cycling-46,Riders practiced safe turns on the quiet cycling route. Fresh tire pressure improved the bicycle ride on rough ground. We compared bicycle gears for the long uphill ride.,cycling,test
+cycling-47,We planned a bicycle ride along the marked trail. A loose chain made pedaling difficult on the uphill section. Next time the riders will carry a pump and puncture kit.,cycling,test
+cycling-48,We adjusted the bicycle brakes beside the cycle path. The riders tested helmets and signals before crossing roads. Next time the riders will carry a pump and puncture kit.,cycling,test
+cycling-49,We planned a bicycle ride along the marked trail. The riders tested helmets and signals before crossing roads. Everyone practiced hand signals before leaving on bicycles.,cycling,test
+coding-40,The coding club wrote Python functions for a small application. The developer traced a bug through the application logs. The coding notes explained how to reproduce and fix the bug.,coding,test
+coding-41,The coding club wrote Python functions for a small application. A failing test exposed an error in the input parser. Our next task is to refactor the parser and rerun tests.,coding,test
+coding-42,Developers reviewed a code change before merging the branch. New unit tests checked edge cases in the program. Our next task is to refactor the parser and rerun tests.,coding,test
+coding-43,The software group added unit tests for a parsing function. The developer traced a bug through the application logs. The software workshop ended with a short code review.,coding,test
+coding-44,The coding club wrote Python functions for a small application. A failing test exposed an error in the input parser. The software workshop ended with a short code review.,coding,test
+coding-45,We debugged a JavaScript function in the programming workshop. A failing test exposed an error in the input parser. Everyone committed the tested code to the Git repository.,coding,test
+coding-46,Developers reviewed a code change before merging the branch. The developer traced a bug through the application logs. The software workshop ended with a short code review.,coding,test
+coding-47,The software group added unit tests for a parsing function. A Python loop produced the wrong result for an empty list. Everyone committed the tested code to the Git repository.,coding,test
+coding-48,The coding club wrote Python functions for a small application. New unit tests checked edge cases in the program. Our next task is to refactor the parser and rerun tests.,coding,test
+coding-49,The software group added unit tests for a parsing function. The code review suggested clearer variable names and smaller functions. The coding notes explained how to reproduce and fix the bug.,coding,test
+music-40,We practiced rhythm patterns before the evening music rehearsal. The guitarist slowed the melody to practice difficult chords. We planned a small concert after another music rehearsal.,music,test
+music-41,We practiced rhythm patterns before the evening music rehearsal. Singers listened carefully to pitch and breathing between phrases. We planned a small concert after another music rehearsal.,music,test
+music-42,Singers warmed up their voices beside the piano. The band repeated a rhythm pattern with softer percussion. We planned a small concert after another music rehearsal.,music,test
+music-43,"The band tuned guitars and arranged a short musical piece. A steady drum rhythm helped the singers keep time. Next rehearsal will combine the melody, harmony and drum parts.",music,test
+music-44,Singers warmed up their voices beside the piano. Piano notes supported the choir harmony in the chorus. Everyone practiced the final verse with guitar accompaniment.,music,test
+music-45,"The music group rehearsed a melody with guitar and keyboard. Piano notes supported the choir harmony in the chorus. Next rehearsal will combine the melody, harmony and drum parts.",music,test
+music-46,"The music group rehearsed a melody with guitar and keyboard. The band repeated a rhythm pattern with softer percussion. Next rehearsal will combine the melody, harmony and drum parts.",music,test
+music-47,We practiced rhythm patterns before the evening music rehearsal. The guitarist slowed the melody to practice difficult chords. Everyone practiced the final verse with guitar accompaniment.,music,test
+music-48,"The band tuned guitars and arranged a short musical piece. Singers listened carefully to pitch and breathing between phrases. The music notes listed chords, tempo and the chorus order.",music,test
+music-49,Singers warmed up their voices beside the piano. A steady drum rhythm helped the singers keep time. Everyone practiced the final verse with guitar accompaniment.,music,test
